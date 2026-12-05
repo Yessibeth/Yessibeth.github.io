@@ -229,7 +229,8 @@ footer .arriba:hover svg{transform:translateY(-3px)}
 .galv{--ink:#F6EBDA;--mut:#CFC8D6;color:#F6EBDA}
 .galv>h3{color:#F0B77C;text-shadow:0 2px 8px rgba(0,0,0,.5)}
 /* tarjetas de proyecto desplegables */
-.proy{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));align-items:start}
+.proy{display:block;column-width:300px;column-gap:22px}
+.poster{break-inside:avoid;margin-bottom:22px;width:100%}
 .poster{cursor:pointer}
 .poster .cu{padding:18px 22px 20px;display:flex;flex-direction:column;flex:1}
 .poster .cu h4{font:700 .78rem "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin:16px 0 4px}
@@ -291,6 +292,7 @@ footer .arriba:hover svg{transform:translateY(-3px)}
 .gbub{background:var(--gb-bg);color:var(--gb-tx);border:1px solid var(--gb-bd);
  box-shadow:0 8px 24px rgba(0,0,0,.3)}
 .gbub p{color:var(--gb-tx)}
+.poster:nth-child(4) .img::before{inset:0;background-size:cover;background-position:center top}
 </style>
 </head>
 <body>
@@ -489,7 +491,8 @@ const P=[
  'Sitio web de cómic con historias alternas. Cada historia es una temporada con su propio universo, empezando por "El corazón del bosque" (siete temporadas), con más historias por venir.',
  'Crear un espacio donde los lectores elijan una historia y entren a su universo, con una presentación visual al estilo cómic.',
  'Sitio web con HTML, CSS y JavaScript, con estilo de cómic (fondo de puntos, títulos con sombra y tipografías de historieta), menú para elegir historia y publicación en GitHub Pages.',
- ['HTML','CSS','JavaScript','GitHub Pages'],'--coral','proyecto4.jpg','https://github.com/Yessibeth/Los-Guardianes-de-Auralia','https://yessibeth.github.io/Los-Guardianes-de-Auralia/'],
+ ['HTML','CSS','JavaScript','GitHub Pages'],'--coral','proyecto4.jpg','https://github.com/Yessibeth/Los-Guardianes-de-Auralia','https://yessibeth.github.io/Los-Guardianes-de-Auralia/',
+ [['HTML',100]]],
 ];
 const C=[
 ['Universidad del Futuro – Tendencias Pedagógicas','Universidad de Panamá · 2026','Seminario-Taller de 40 horas','certs/universidad-panama.jpg','Educación',true],
